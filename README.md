@@ -6,6 +6,10 @@
 **Built for:** the [Nebius x NVIDIA Global AI Hackathon](https://nebiusglobalaihackathon.devpost.com/)
 **License:** Apache 2.0 (see [LICENSE](LICENSE))
 
+![Dashboard after a mock run: all ten stages finished](docs/screenshots/dashboard.png)
+
+*The dashboard after a run in mock mode. The numbers on it are synthetic; see the status below.*
+
 Show It Once turns a single phone demonstration into a deployable robot skill. The
 capture is understood, the room becomes a digital twin, the motion is extracted in an
 object-centric form, retargeted to a robot, verified in simulation, multiplied into

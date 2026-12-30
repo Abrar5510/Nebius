@@ -62,7 +62,7 @@ def test_health_and_stage_definitions(running_server: Client) -> None:
 def test_static_dashboard_and_path_safety(running_server: Client) -> None:
     status, raw, content_type = running_server.request("/")
     assert status == 200
-    assert b"SHOW IT ONCE" in raw
+    assert b"Show It Once" in raw
     assert content_type.startswith("text/html")
     status, _, _ = running_server.request("/static/app.js")
     assert status == 200
